@@ -104,6 +104,7 @@ lucide-react/dist/esm/icons/mic.mjs:
 lucide-react/dist/esm/icons/monitor-play.mjs:
 lucide-react/dist/esm/icons/music.mjs:
 lucide-react/dist/esm/icons/orbit.mjs:
+lucide-react/dist/esm/icons/pause.mjs:
 lucide-react/dist/esm/icons/play.mjs:
 lucide-react/dist/esm/icons/radio.mjs:
 lucide-react/dist/esm/icons/rotate-ccw.mjs:
@@ -116,6 +117,7 @@ lucide-react/dist/esm/icons/star.mjs:
 lucide-react/dist/esm/icons/ticket-percent.mjs:
 lucide-react/dist/esm/icons/ticket.mjs:
 lucide-react/dist/esm/icons/timer.mjs:
+lucide-react/dist/esm/icons/toilet.mjs:
 lucide-react/dist/esm/icons/trophy.mjs:
 lucide-react/dist/esm/icons/tv.mjs:
 lucide-react/dist/esm/icons/user-round.mjs:
